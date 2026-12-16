@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf9f6">
-<meta name="description" content="Jerdenn Calag, systems administrator based in Compostela, Philippines. Network operations, cloud infrastructure, IT support and help desk automation.">
+<meta name="description" content="Jerdenn Calag, systems administrator in Compostela, Philippines. Network operations, IT support, Votel voice agents and CRM automation.">
 <meta property="og:title" content="Jerdenn Calag — Systems Administrator &amp; NOC Support">
-<meta property="og:description" content="Eight projects covering server monitoring, DNS, email migration and tools for support teams.">
+<meta property="og:description" content="13 projects covering server monitoring, email migration, Votel voice agents, CRM integrations and lead follow-up.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%23171a1b'/%3E%3Cpath d='M7 22h6a4 4 0 008 0V8h6v14a10 10 0 01-20 0' fill='white'/%3E%3Cpath d='M29 26h6v6h-6z' fill='%23ff561c'/%3E%3C/svg%3E">
 <title>Jerdenn Calag — Systems Administrator &amp; NOC Support</title>
@@ -120,6 +120,14 @@ h2{font-size:clamp(2.2rem,3.3vw,3.35rem);letter-spacing:-.065em}
 .row .type{text-align:right;padding-right:1.25rem;color:#454749}
 .row .expanded{margin:0 13rem 2rem 3.8rem}
 .row .expanded p:first-child{margin-top:0}
+.flow{list-style:none;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 0;margin:0 0 1.1rem;padding:0;color:var(--ink);font-family:var(--mono);font-size:.93rem}
+.flow li{display:flex;align-items:center}
+.flow li+li:before{content:"→";font:1.2rem/1 Arial,sans-serif;color:var(--rust);padding:0 .8rem}
+@media(max-width:42rem){
+ .flow{flex-direction:column;align-items:flex-start;gap:.25rem;margin-bottom:1rem}
+ .flow li{display:block}
+ .flow li+li:before{display:block;content:"↓";padding:0 0 .3rem}
+}
 .band{display:grid;grid-template-columns:30% minmax(0,1fr);column-gap:4%;padding-block:clamp(3rem,6vw,5.5rem);border-top:1.4px solid var(--ink)}
 #experience{margin-top:4.6rem}
 .section-side .resume{background:transparent;color:var(--ink);padding:0;margin-top:1rem;text-decoration:underline;text-underline-offset:.35rem;text-decoration-color:var(--red)}
@@ -209,7 +217,7 @@ footer :focus-visible{outline-color:#ff9069}
  .portfolio{padding-top:1.75rem}
  .section-header{position:relative;display:block;margin-bottom:1.2rem}
  .sort{margin-top:.75rem}
- #filter-group{gap:clamp(.85rem,4.5vw,1.6rem)}
+ #filter-group{gap:clamp(.7rem,3.4vw,1.55rem)}
  #filter-group button{font-size:clamp(.875rem,3.8vw,1rem);white-space:nowrap}
  .search-toggle{position:absolute;right:0;top:0}
  .search-toggle:before{display:none}
@@ -255,7 +263,7 @@ footer :focus-visible{outline-color:#ff9069}
  .actions .button{padding:.65rem .84rem}
  .location:before,.total,.role svg{display:none}
  .location{font-size:.75rem}
- #filter-group{gap:clamp(.5rem,3.15vw,.84rem)}
+ #filter-group{gap:clamp(.5rem,2.8vw,.84rem)}
  .end{font-size:.83rem;gap:.75rem}
 }
 @media(prefers-reduced-motion:reduce){
@@ -295,7 +303,7 @@ footer :focus-visible{outline-color:#ff9069}
   <div class="intro">
    <div class="role mono"><svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><path d="M0 11h6l4-8 6 14 4-10 2 4h6" fill="none" stroke="currentColor" stroke-width="2.3"/></svg>Systems Administrator &amp; NOC Support</div>
    <h1 id="name">Jerdenn <br>Calag<span>.</span></h1>
-   <p>I look after 12 cloud servers and 48+ applications. I troubleshoot outages and phone issues, and build tools that help our support team handle tickets.</p>
+   <p>I look after 12 cloud servers and 48+ applications. I troubleshoot outages and build tools that help our teams handle calls, follow up on leads and resolve tickets.</p>
    <div class="actions"><a class="button resume" data-cv href="./Jerdenn_Calag_Resume.pdf" download="Jerdenn_Calag_Resume.pdf"><svg class="symbol ico-download" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download résumé</a><a class="social" href="https://www.linkedin.com/in/jerdenn-calag-70a075282/" target="_blank" rel="noopener noreferrer"><svg class="symbol ico-linkedin" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2" stroke="none" fill="currentColor"/><g fill="var(--paper)" stroke="none"><circle cx="7" cy="7" r="1.5"/><rect x="5.65" y="9.7" width="2.7" height="8.7"/><path d="M10.3 9.7h2.6v1.2c2-2.6 6.1-1.7 6.1 2v5.5h-2.7v-5.1c0-1.9-3.3-2.3-3.3.3v4.8h-2.7z"/></g></svg> LinkedIn</a></div>
   </div>
   <div class="hero-art"><img width="1402" height="1122" fetchpriority="high" src="./media/server.webp" alt="Ink illustration of a monitor, network switches and orange patch cables."></div>
@@ -305,7 +313,7 @@ footer :focus-visible{outline-color:#ff9069}
    <h2 id="work-title">Selected work</h2>
    <div class="sort">
     <div id="filter-group" role="group" aria-label="Filter projects">
-     <button type="button" aria-pressed="true" data-category="All">All <span class="total">8</span></button>
+     <button type="button" aria-pressed="true" data-category="All">All <span class="total">13</span></button>
      <button type="button" aria-pressed="false" data-category="Network ops">Network ops</button>
      <button type="button" aria-pressed="false" data-category="Automation">Automation</button>
      <button type="button" aria-pressed="false" data-category="Web apps">Web apps</button>
@@ -315,10 +323,10 @@ footer :focus-visible{outline-color:#ff9069}
   </div>
   <div id="searchbar" hidden>
    <label for="query">Search projects or tools</label>
-   <input id="query" type="search" autocomplete="off" placeholder="Try Grafana, 3CX or PHP">
+   <input id="query" type="search" autocomplete="off" placeholder="Try Votel, CRM or Grafana">
    <button class="reset" type="button">Clear</button>
   </div>
-  <p class="sr-only" id="count" role="status" aria-live="polite">8 projects</p>
+  <p class="sr-only" id="count" role="status" aria-live="polite">13 projects</p>
   <div id="cases"><details class="case featured" id="server-monitoring" data-kind="Network ops">
  <summary>
    <span class="case-art trace" aria-hidden="true"></span>
@@ -336,6 +344,51 @@ footer :focus-visible{outline-color:#ff9069}
    <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
  </summary>
  <div class="expanded"><p>I led the move from Microsoft 365 to Google Workspace across four business entities. That included SharePoint transfers and changes to user accounts and device management.</p><p>For the IMAP migration, I tuned Dovecot, checked for duplicate messages and moved over 300 GB of mail. I changed the MX records in Cloudflare, checked SPF, DKIM and DMARC, and documented the results for each brand.</p><p class="stack"><strong>Tools</strong> Microsoft 365, Google Workspace, Dovecot, IMAP, Cloudflare</p></div>
+</details>
+<details class="case row" id="votel-agents" data-kind="Automation">
+ <summary>
+   <span class="case-icon"><svg class="symbol ico-headset" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-3a9 9 0 0 1 18 0v6a4 4 0 0 1-4 4h-4"/><rect x="3" y="10" width="4.5" height="7.5" rx="1.4"/><rect x="16.5" y="10" width="4.5" height="7.5" rx="1.4"/><path d="M13 21h-2"/></svg></span>
+   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Votel voice agents and SMS follow-up</span><span class="case-summary">I set up AI agents to collect caller details and built a Votel workflow that sends a text after an incoming call.</span></span>
+   <span class="type mono">Automation</span>
+   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+ </summary>
+ <div class="expanded"><p>I used incoming calls to trigger an automatic text to the caller. I tested SMS delivery separately from the voice agent so I could tell which step needed attention.</p><p>For lead capture, I checked both the contact record and the callback task. That caught a handoff issue on a test call. The agent had saved the contact details, but the team had no reminder to call back.</p><p class="stack"><strong>Tools</strong> Votel.ai, AI voice agents, SMS, lead capture</p></div>
+</details>
+<details class="case row" id="elevate-crm" data-kind="Web apps">
+ <summary>
+   <span class="case-icon"><svg class="symbol ico-records" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16a3 3 0 0 1 6 0m3-7h5m-5 4h5"/></svg></span>
+   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Lead handoffs in the Elevate Calls CRM</span><span class="case-summary">I tested how new inquiries entered the support queue and reviewed the rules for assigning leads.</span></span>
+   <span class="type mono">Web apps</span>
+   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+ </summary>
+ <div class="expanded"><p>The Elevate Calls CRM brings customer records, leads and service requests together. When an inquiry comes in, someone needs to know it’s theirs to handle.</p><p>I checked which fields the CRM records for each lead and what triggers a follow-up. I also emailed test requests to the queue and asked the support team to check where they landed and who could pick them up.</p><p class="stack"><strong>Tools</strong> Elevate Calls CRM, email, support queue</p></div>
+</details>
+<details class="case row" id="website-leads" data-kind="Automation">
+ <summary>
+   <span class="case-icon"><svg class="symbol ico-contact" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="4"/><path d="M2 20a6.5 6.5 0 0 1 13 0m0-9 2.3 2.3L22 8"/></svg></span>
+   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Callback requests for GoSafer and DocDX</span><span class="case-summary">I set up two website assistants, trained them on each business’s FAQs and tested how they captured leads.</span></span>
+   <span class="type mono">Automation</span>
+   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+ </summary>
+ <div class="expanded"><p>I configured each assistant with its own answers, callback instructions and lead scoring rules. For example, the clinic assistant can point a visitor to the booking page or take a request for a callback.</p><p>For DocDX, I added seven FAQs and corrected the scoring weights so they added up to 100%. I used test conversations on both websites to check that a visitor could request a callback and that the right team received the transcript.</p><p class="stack"><strong>Tools</strong> Knock Knock AI, WordPress, lead scoring, email</p></div>
+</details>
+<details class="case row" id="lead-alerts" data-kind="Automation">
+ <summary>
+   <span class="case-icon"><svg class="symbol ico-relay" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8.5" width="6.5" height="6.5" rx="1.6"/><rect x="16" y="2" width="6" height="6" rx="1.5"/><rect x="16" y="16" width="6" height="6" rx="1.5"/><path d="M8.5 12h3.7M16 5h-2.5a1.3 1.3 0 0 0-1.3 1.3v11.4a1.3 1.3 0 0 0 1.3 1.3H16"/></svg></span>
+   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">New lead alerts in Google Chat</span><span class="case-summary">When the direct webhook failed, I used Pabbly Connect to deliver website inquiries to Google Chat.</span></span>
+   <span class="type mono">Automation</span>
+   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+ </summary>
+ <div class="expanded"><ol class="flow" aria-label="Workflow"><li>Website chat</li><li>Pabbly Connect</li><li>Google Chat</li></ol><p>I built separate notification workflows for GoSafer Security and DocDX. For GoSafer, I submitted a callback request and checked that the team could see the conversation in Google Chat.</p><p>For DocDX, I tested two alerts in a dedicated test space. One arrived when the site captured a lead and the other when the chat ended. I checked both messages in Google Chat to make sure they reached their destination.</p><p class="stack"><strong>Tools</strong> Knock Knock AI, webhooks, Pabbly Connect, Google Chat</p></div>
+</details>
+<details class="case row" id="proposal-intake" data-kind="Web apps">
+ <summary>
+   <span class="case-icon"><svg class="symbol ico-draft" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9M8 7h3m-3 4h1m-1 6h2"/><path d="M12 14l.8-3.6 6.9-6.9a1.9 1.9 0 0 1 2.7 2.7l-6.9 6.9L12 14Z"/></svg></span>
+   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">From a bid request to a proposal draft</span><span class="case-summary">I built an intake tool for the GoSafer CRM that turns emailed bid requests into editable drafts.</span></span>
+   <span class="type mono">Web apps</span>
+   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+ </summary>
+ <div class="expanded"><ol class="flow" aria-label="Workflow"><li>Bid request</li><li>Draft queue</li><li>Staff review</li></ol><p>I built a Gmail connector with read-only access and a review queue for incoming proposal requests. The person preparing the bid can open the draft, check the scope and edit it before approval.</p><p>I also built a connector for BuildingConnected to import bid opportunities and check for duplicates. All six local connector tests and all four tests for the standalone proposal builder passed.</p><p class="stack"><strong>Tools</strong> Gmail API, OAuth, BuildingConnected, Next.js, NestJS, PostgreSQL</p></div>
 </details>
 <details class="case row" id="dns-routing" data-kind="Network ops">
  <summary>
@@ -402,7 +455,8 @@ footer :focus-visible{outline-color:#ff9069}
     <p><strong>Voice and messaging.</strong> I manage 3CX and Telnyx for calls and Twilio for SMS. When a call connects without audio or reaches the wrong extension, I check the 3CX logs and SIP trace. I also investigate suspected toll fraud.</p>
     <p><strong>Endpoint security.</strong> I rolled out Kickidler data loss prevention on 20+ PCs, set USB restrictions and configured Tailscale for remote access. I manage endpoint policies in Bitdefender GravityZone.</p>
     <p><strong>Healthcare and security support.</strong> I support DocDX staff with accounts, workstations and phones. At GoSafer Security, I troubleshoot Brivo and Alarm.com access issues and work with field technicians. In one case, live camera feeds worked but playback failed. I checked the recorder, found it showed no available storage and recommended an on-site inspection.</p>
-    <p><strong>Team support.</strong> I write step-by-step guides in ScribeHow and train staff on common IT tasks. I also help the ElevateCalls, DocDX and GoSafer marketing teams with Votel, Socialmonials and newsletter delivery.</p></article>
+    <p><strong>Lead follow-up.</strong> I set up Votel voice agents and automated text replies for incoming calls. I also test how the Elevate Calls CRM handles new inquiries and check that website leads reach the right team.</p>
+    <p><strong>Team support.</strong> I write guides in ScribeHow and train staff on common IT tasks. I help the ElevateCalls, DocDX and GoSafer marketing teams with Sociamonials and newsletter delivery.</p></article>
    <article><div class="job-head"><h3>IT Supervisor</h3><span class="dates mono">Jun 2024 – Oct 2025</span></div><p class="company">OCAI Tech Solutions <span>On-site</span></p>
     <p>I led the help desk, managed Active Directory and Intune, and supported RingCentral, Microsoft 365 and Google Workspace. I configured VLANs, VPNs and firewall rules, audited equipment and trained new hires on IT policies.</p></article>
    <article><div class="job-head"><h3>IT Support Intern</h3><span class="dates mono">Feb 2024 – Jun 2024</span></div><p class="company">SPLACE BPO <span>On-site</span></p>
@@ -420,6 +474,7 @@ footer :focus-visible{outline-color:#ff9069}
    <dl><div><dt>NOC and monitoring</dt><dd>Grafana, Prometheus, Loki, Alertmanager, Linux logs</dd></div>
    <div><dt>Infrastructure</dt><dd>Linux, Windows Server, Linode, Cloudron, Docker, Nginx, Cloudflare, Tailscale</dd></div>
    <div><dt>Support and access</dt><dd>FreeScout, SyncroMSP, 3CX, Telnyx, Google Workspace, Microsoft 365, Intune</dd></div>
+   <div><dt>Automation</dt><dd>Votel.ai, Knock Knock AI, Pabbly Connect, Google Chat, webhooks</dd></div>
    <div><dt>Development</dt><dd>PowerShell, Bash, Python, Node.js, PHP, Apps Script, MySQL, PostgreSQL</dd></div></dl>
   </div>
  </section>

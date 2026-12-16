@@ -326,7 +326,7 @@ footer :focus-visible{outline-color:#ff9069}
    <span class="type mono">Network ops</span>
    <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
  </summary>
- <div class="expanded"><p>A spike on a graph tells me when something changed. To find out why, I need the logs from that server at the same time.</p><p>I brought Prometheus metrics and Loki logs together in Grafana, using Promtail to collect the logs. When Alertmanager sends a Telegram warning about a failing container or a suspicious login, I can check the affected server and time window in one dashboard.</p><p class="stack"><strong>Tools</strong> Grafana, Prometheus, Loki, Promtail, Alertmanager, Telegram</p></div>
+ <div class="expanded"><p>When a container fails, I need to know which server it was running on and what happened just before the alert.</p><p>I used Promtail to send logs to Loki and added them to Grafana alongside Prometheus metrics. When Alertmanager sends a Telegram alert, I can check the affected host and time window, then verify that the service has recovered.</p><p class="stack"><strong>Tools</strong> Grafana, Prometheus, Loki, Promtail, Alertmanager, Telegram</p></div>
 </details>
 <details class="case featured" id="mail-migration" data-kind="Network ops">
  <summary>
@@ -353,7 +353,7 @@ footer :focus-visible{outline-color:#ff9069}
    <span class="type mono">Automation</span>
    <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
  </summary>
- <div class="expanded"><p>The team used to check 3CX for voicemail and FreeScout for tickets. I connected FreeScout to Google Chat through Pabbly Connect and wrote a Node.js webhook for 3CX.</p><p>Each voicemail appears as a card in the same Google Chat space as new tickets, so staff can spot both while they work.</p><p class="stack"><strong>Tools</strong> 3CX, FreeScout, Google Chat, Node.js, Pabbly Connect</p></div>
+ <div class="expanded"><p>I connected FreeScout to Google Chat through Pabbly Connect and wrote a Node.js webhook for 3CX voicemail.</p><p>I used Google Chat cards to display voicemail notifications alongside ticket alerts. The team can spot new messages without checking two separate inboxes.</p><p class="stack"><strong>Tools</strong> 3CX, FreeScout, Google Chat, Node.js, Pabbly Connect</p></div>
 </details>
 <details class="case row" id="freescout" data-kind="Web apps">
  <summary>
@@ -367,11 +367,11 @@ footer :focus-visible{outline-color:#ff9069}
 <details class="case row" id="onboarding" data-kind="Automation">
  <summary>
    <span class="case-icon"><svg class="symbol ico-checklist" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 6 2 2 4-5m-6 9 2 2 4-5m-6 9 2 2 4-5M11 6h10M11 12h10M11 18h10"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">New hire checklists for six roles</span><span class="case-summary">A Google Sheets script generates a 23-task checklist for each new employee’s role.</span></span>
+   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">New hire checklists for six roles</span><span class="case-summary">A Google Sheets tool creates a 23-task checklist for each of six roles.</span></span>
    <span class="type mono">Automation</span>
    <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
  </summary>
- <div class="expanded"><p>Account setup, equipment and access approvals vary by role. I put those steps into Google Sheets and used Apps Script to create a checklist from the selected position.</p><p>The person setting up a new hire gets the right list of tasks, including approvals and documentation, without rebuilding it from old messages.</p><p class="stack"><strong>Tools</strong> Google Sheets, Google Apps Script</p></div>
+ <div class="expanded"><p>Someone setting up a new hire selects the position in Google Sheets. A script creates the checklist for that role, including account setup, equipment and access approvals.</p><p>I used Google Apps Script to generate the lists and documented setup steps in ScribeHow so staff can follow the same process for the next hire.</p><p class="stack"><strong>Tools</strong> Google Sheets, Google Apps Script, ScribeHow</p></div>
 </details>
 <details class="case row" id="support-widget" data-kind="Web apps">
  <summary>
@@ -398,13 +398,13 @@ footer :focus-visible{outline-color:#ff9069}
   <div class="jobs">
    <article><div class="job-head"><h3>Systems Administrator / IT Specialist</h3><span class="dates mono">Nov 2025 – Present</span></div>
     <p class="company">Elevate Calls, Inc. <span>Remote</span></p>
-    <p><strong>Network operations.</strong> I monitor servers in Singapore, Newark and Osaka. When an alert comes in, I compare the Grafana timeline with Linux and Docker logs to trace the outage and confirm when service returns.</p>
-    <p><strong>Voice and messaging.</strong> I manage 3CX and Telnyx calling and support Twilio messaging. If a call connects with no audio or reaches the wrong extension, I check the call logs and SIP trace. I also investigate suspected toll fraud.</p>
+    <p><strong>Network operations.</strong> I monitor servers in Singapore, Newark and Osaka. When a service goes down, I compare the alert time with Linux and Docker logs to find the cause and confirm recovery. I also manage DNS records, renew TLS certificates and back up MySQL and PostgreSQL databases.</p>
+    <p><strong>Voice and messaging.</strong> I manage 3CX and Telnyx for calls and Twilio for SMS. When a call connects without audio or reaches the wrong extension, I check the 3CX logs and SIP trace. I also investigate suspected toll fraud.</p>
     <p><strong>Endpoint security.</strong> I rolled out Kickidler data loss prevention on 20+ PCs, set USB restrictions and configured Tailscale for remote access. I manage endpoint policies in Bitdefender GravityZone.</p>
-    <p><strong>Healthcare and security support.</strong> I help DocDX staff with accounts, workstations and phones. At GoSafer Security, I troubleshoot Brivo and Alarm.com access issues, check camera playback and coordinate visits with field technicians.</p>
-    <p>I also help the ElevateCalls, DocDX and GoSafer marketing teams with Votel, Socialmonials and newsletter delivery.</p></article>
+    <p><strong>Healthcare and security support.</strong> I support DocDX staff with accounts, workstations and phones. At GoSafer Security, I troubleshoot Brivo and Alarm.com access issues and work with field technicians. In one case, live camera feeds worked but playback failed. I checked the recorder, found it showed no available storage and recommended an on-site inspection.</p>
+    <p><strong>Team support.</strong> I write step-by-step guides in ScribeHow and train staff on common IT tasks. I also help the ElevateCalls, DocDX and GoSafer marketing teams with Votel, Socialmonials and newsletter delivery.</p></article>
    <article><div class="job-head"><h3>IT Supervisor</h3><span class="dates mono">Jun 2024 – Oct 2025</span></div><p class="company">OCAI Tech Solutions <span>On-site</span></p>
-    <p>I led the help desk and supported RingCentral, Microsoft 365 and Google Workspace. I managed Active Directory and Intune, configured VLANs, VPNs and firewall rules, and ran equipment audits. I also helped new hires get set up and trained them on IT policies.</p></article>
+    <p>I led the help desk, managed Active Directory and Intune, and supported RingCentral, Microsoft 365 and Google Workspace. I configured VLANs, VPNs and firewall rules, audited equipment and trained new hires on IT policies.</p></article>
    <article><div class="job-head"><h3>IT Support Intern</h3><span class="dates mono">Feb 2024 – Jun 2024</span></div><p class="company">SPLACE BPO <span>On-site</span></p>
     <p>I set up Active Directory and Google Workspace accounts, installed software, tracked equipment and monitored firewall activity.</p></article>
   </div>
@@ -414,7 +414,7 @@ footer :focus-visible{outline-color:#ff9069}
    <img class="portrait" src="./media/portrait.jpg" width="690" height="815" loading="lazy" alt="Jerdenn Calag"></div>
   <div class="bio">
    <p class="lead">I’m Jerdenn, a systems administrator in Compostela, Davao, Philippines. I work remotely on U.S. Eastern hours.</p>
-   <p>I started on the help desk. When someone says “the phones are down,” I ask who’s affected, when it started and whether the call connects. Those three questions usually tell me where to look first.</p>
+   <p>I started on the help desk. One habit I’ve kept is asking people to walk me through what happened before I open the logs. A call that never connected and a call that went silent can sound like the same problem at first.</p>
    <p>I earned my bachelor’s degree in Information Technology at Legacy College of Compostela in 2024.</p>
    <h3>Tools I use</h3>
    <dl><div><dt>NOC and monitoring</dt><dd>Grafana, Prometheus, Loki, Alertmanager, Linux logs</dd></div>

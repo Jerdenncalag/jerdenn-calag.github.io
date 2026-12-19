@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#faf9f6">
-<meta name="description" content="Jerdenn Calag, systems administrator in Compostela, Philippines. Network operations, IT support, Votel voice agents and CRM automation.">
-<meta property="og:title" content="Jerdenn Calag — Systems Administrator &amp; NOC Support">
-<meta property="og:description" content="13 projects covering server monitoring, email migration, Votel voice agents, CRM integrations and lead follow-up.">
+<meta name="description" content="Jerdenn Calag, systems administrator in Compostela, Philippines. Explore network operations, healthcare IT, remote security systems support, internal tools and marketing automation.">
+<meta property="og:title" content="Jerdenn Calag — Systems Administration · Remote IT Support · Automation">
+<meta property="og:description" content="18 projects in network operations, healthcare IT, remote security systems support, workflow automation and marketing.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%23171a1b'/%3E%3Cpath d='M7 22h6a4 4 0 008 0V8h6v14a10 10 0 01-20 0' fill='white'/%3E%3Cpath d='M29 26h6v6h-6z' fill='%23ff561c'/%3E%3C/svg%3E">
-<title>Jerdenn Calag — Systems Administrator &amp; NOC Support</title>
+<title>Jerdenn Calag — Systems Administration · Remote IT Support · Automation</title>
 <style>
 @font-face{font-family:'DM Sans';src:url(./media/dm-sans/DMSans_400Regular.ttf) format('truetype');font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:'DM Sans';src:url(./media/dm-sans/DMSans_700Bold.ttf) format('truetype');font-style:normal;font-weight:700;font-display:swap}
@@ -72,11 +72,12 @@ h1 span{color:var(--red);margin-left:.01em}
 .hero-art{justify-self:end;width:97%;margin-right:-1.3%;mix-blend-mode:multiply}
 .hero-art img{height:auto;width:100%;max-width:100%;object-fit:contain}
 h2{font-size:clamp(2.2rem,3.3vw,3.35rem);letter-spacing:-.065em}
-.portfolio{border-top:1.4px solid var(--ink);padding-top:2.25rem}
+.group-anchor{position:absolute;left:0;top:0;width:1px;height:1px;pointer-events:none}
+.portfolio{position:relative;border-top:1.4px solid var(--ink);padding-top:2.25rem}
 .section-header,.sort,#filter-group{display:flex;align-items:center}
 .section-header{justify-content:space-between;gap:1.5rem;margin-bottom:1.95rem}
 .sort{gap:1.3rem;align-self:flex-end}
-#filter-group{gap:1.6rem}
+#filter-group{gap:clamp(.85rem,1.6vw,1.48rem)}
 #filter-group button{font-size:1rem;letter-spacing:-.02em;line-height:1.45;padding:.625rem .06rem;min-height:44px;position:relative;color:#494b4e}
 #filter-group button:after{content:"";position:absolute;bottom:3px;left:0;width:100%;height:2px;transform:scaleX(0);background:var(--red);transition:transform .16s}
 #filter-group [aria-pressed="true"]{font-weight:700;color:var(--ink)}
@@ -90,43 +91,108 @@ h2{font-size:clamp(2.2rem,3.3vw,3.35rem);letter-spacing:-.065em}
 #searchbar input{min-width:0;width:auto;flex:1;background:var(--paper);border:1px solid #8e928e;border-radius:4px;padding:.55rem .8rem}
 .reset{font-weight:bold;text-decoration:underline;text-underline-offset:.2rem;min-height:2.8rem}
 .empty{text-align:center;padding:3.7rem 0}
-#cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,2.3vw,2.2rem);align-items:start}
-.featured{padding-bottom:2.6rem;min-width:0}
-.featured summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2rem}
-.case-art{--crop:100.5%;display:block;grid-column:1/-1;width:100%;aspect-ratio:2.54;background-image:url(./media/covers.webp);background-size:var(--crop) auto;background-repeat:no-repeat;border-radius:5px;transition:background-size .4s cubic-bezier(.2,.68,.1,1)}
-.trace{background-position:center top;background-color:#151515}
-.letters{background-position:center bottom;background-color:var(--red)}
-.featured .type{display:none}
-.case-copy{display:flex;flex-direction:column;gap:.45rem;min-width:0}
-.case-title{font-size:clamp(1.5rem,2.04vw,1.92rem);line-height:1.17;font-weight:700;letter-spacing:-.045em;text-wrap:pretty}
-.case-summary,.expanded p,.jobs article>p:not(.company),.bio>p,dd{font-size:1.0625rem;line-height:1.55;color:var(--muted);letter-spacing:-.012em;text-wrap:pretty}
-.toggle{display:grid;place-items:center;width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid #bcbfbc;transition:background .18s,border-color .18s,color .18s}
+/* A single print per project, with the matching story behind it. */
+#cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.45rem clamp(1.35rem,2.25vw,2.3rem);align-items:start}
+.case{min-width:0}
+.case summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 .6rem;border-radius:5px}
+.art-wrap{display:block;grid-column:1/-1;overflow:hidden;border-radius:6px;margin-bottom:1rem}
+.case-art{display:block;width:100%;aspect-ratio:16/9;background-size:303% 303%;background-repeat:no-repeat;background-color:#e9e4da;transition:transform .4s cubic-bezier(.2,.68,.1,1)}
+.plate-a{background-image:url(./media/projects-a.webp)}
+.plate-b{background-image:url(./media/projects-b.webp)}
+.pos-0{background-position:.74% .74%}
+.pos-1{background-position:50% .74%}
+.pos-2{background-position:99.26% .74%}
+.pos-3{background-position:.74% 50%}
+.pos-4{background-position:50% 50%}
+.pos-5{background-position:99.26% 50%}
+.pos-6{background-position:.74% 99.26%}
+.pos-7{background-position:50% 99.26%}
+.pos-8{background-position:99.26% 99.26%}
+.case-copy{display:flex;flex-direction:column;gap:.28rem;min-width:0}
+.type,#reader-kind{color:var(--rust);font-size:.775rem;line-height:1.4;letter-spacing:.023em;text-transform:uppercase}
+.case-title{font-size:clamp(1.29rem,1.76vw,1.52rem);line-height:1.15;font-weight:700;letter-spacing:-.044em;text-wrap:pretty}
+.jobs article>p:not(.company),.bio>p,dd{font-size:1.0625rem;line-height:1.58;color:var(--muted);letter-spacing:-.012em;text-wrap:pretty}
+.case-summary{grid-column:1/-1;font-size:1rem;letter-spacing:-.01em;line-height:1.5;margin-top:.54rem;color:var(--muted);text-wrap:pretty}
+.examples{color:var(--rust);text-decoration:underline;text-underline-offset:.2rem}
+.examples:hover{color:var(--ink)}
+.toggle,.dismiss{display:grid;place-items:center;width:2.22rem;height:2.22rem;border-radius:50%;border:1px solid #bcbfbc;transition:background .18s,border-color .18s,color .18s}
 @media (hover:hover){
- .case summary:hover .toggle{background:var(--ink);border-color:var(--ink);color:white}
- .case summary:hover .case-art{--crop:105%}
+ .case summary:hover .toggle,.dismiss:hover{color:white;background:var(--ink);border-color:var(--ink)}
+ .case summary:hover .case-art{transform:scale(1.035)}
 }
 .case[open] .toggle{background:var(--ink);border-color:var(--ink);color:white}
 .case[open] .stem{display:none}
-.expanded{margin-top:1.15rem;max-width:48rem}
-.expanded p{color:#2a3033;font-size:1.02rem;margin-top:.8rem;line-height:1.65}
-.expanded .stack{font-size:.94rem;color:var(--muted);border-left:2px solid var(--red);padding-left:.8rem;margin-top:1.15rem}
-.stack strong{margin-right:.7rem;color:var(--ink)}
-.row{grid-column:1/-1;border-top:1px solid var(--line)}
-.row summary{padding:1.6rem 0;display:grid;grid-template-columns:2.5rem minmax(0,1fr) 8.8rem auto;align-items:center;gap:1.3rem}
-.case-icon{color:#242829;display:grid;justify-items:start}
-.row .case-title{font-size:clamp(1.25rem,1.7vw,1.6rem)}
-.row .case-copy{gap:.25rem}
-.row .case-summary{font-size:1rem}
-.row .type{text-align:right;padding-right:1.25rem;color:#454749}
-.row .expanded{margin:0 13rem 2rem 3.8rem}
-.row .expanded p:first-child{margin-top:0}
-.flow{list-style:none;display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 0;margin:0 0 1.1rem;padding:0;color:var(--ink);font-family:var(--mono);font-size:.93rem}
-.flow li{display:flex;align-items:center}
-.flow li+li:before{content:"→";font:1.2rem/1 Arial,sans-serif;color:var(--rust);padding:0 .8rem}
-@media(max-width:42rem){
- .flow{flex-direction:column;align-items:flex-start;gap:.25rem;margin-bottom:1rem}
- .flow li{display:block}
- .flow li+li:before{display:block;content:"↓";padding:0 0 .3rem}
+.expanded{margin-top:1rem}
+.narrative p{font-size:1rem;color:#2a3033;line-height:1.6;letter-spacing:-.009em;text-wrap:pretty}
+.narrative p+p{margin-top:.72rem}
+.stack{font-size:.93rem;line-height:1.58;letter-spacing:-.006em;color:#4a4d4d;margin-top:1.1rem;text-wrap:pretty}
+.stack strong{color:var(--ink);margin-right:.4rem}
+.flow{display:flex;align-items:center;gap:.6rem 0;margin:0;padding:0;list-style:none;}
+.flow li{flex:1;min-width:0;position:relative;text-align:center;font-size:.975rem;letter-spacing:-.016em;font-weight:700;line-height:1.3;padding:.6rem .9rem}
+.flow li+li:before{content:"→";position:absolute;top:50%;left:0;transform:translate(-50%,-50%);font:1.4rem/1 Arial,sans-serif;color:var(--rust)}
+.expanded .flow{display:none}
+html:has(#reader[open]){overflow:hidden}
+html{scrollbar-gutter:stable}
+#reader{--inset:clamp(1.1rem,3vw,2.1rem);border:none;border-radius:12px;max-width:none;width:min(92vw,59rem);padding:0;color:var(--ink);background:var(--paper);max-height:90vh;max-height:90dvh;box-shadow:0 35px 110px #15151542;overscroll-behavior:contain}
+#reader[open]{display:flex;flex-direction:column;animation:reveal .2s ease-out}
+@keyframes reveal{from{transform:translateY(6px);opacity:.45}to{transform:translateY(0);opacity:1}}
+#reader::backdrop{background:rgba(21,23,23,.62)}
+.reader-top,.reader-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 var(--inset);flex:none}
+.reader-top{padding:.9rem 0;border-bottom:1px solid var(--line)}
+#reader-kind{font-size:.87rem}
+.dismiss{flex-shrink:0;width:2.4rem;height:2.4rem}
+.dismiss:focus:not(:focus-visible){outline:none}
+.reader-scroll{overflow-y:auto;overscroll-behavior:contain;min-height:0;padding:var(--inset)}
+.reader-scroll:focus-visible{outline-offset:-3px;outline-width:2px}
+.reader-main{display:grid;grid-template-columns:39% minmax(0,1fr);gap:var(--inset)}
+.reader-figure .art-wrap{margin:0}
+#reader-title{font-size:clamp(1.8rem,3vw,2.45rem);line-height:1.12;letter-spacing:-.05em;margin:0 0 1rem;text-wrap:balance}
+.reader-steps{border-radius:5px;margin-top:1.8rem;background:#eae9e3;padding:.65rem .3rem}
+.reader-nav{padding:.56rem 0;border-top:1px solid var(--line)}
+.reader-nav button{min-height:44px;display:flex;gap:.65rem;align-items:center;font-size:1rem;font-weight:700;letter-spacing:-.02em}
+.reader-nav button span{font:1.4rem/1 Arial,sans-serif}
+.reader-nav button:hover{color:var(--rust)}
+.position{font-size:.84rem;color:var(--muted)}
+@media(max-width:61rem){
+ #cases{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.45rem}
+}
+@media(max-width:47rem){
+ .wide-label{display:none}
+ .art-wrap{margin-bottom:.75rem}
+ .type{font-size:.735rem}
+ .case-title{font-size:1.24rem}
+ .case-summary{font-size:.96rem}
+ .reader-main{display:flex;flex-direction:column;gap:1.1rem}
+ #reader{max-width:31rem;max-height:93dvh}
+ .reader-figure{display:contents}
+ .reader-figure .art-wrap{order:0}
+ .reader-figure .stack{order:2;margin:0}
+ .reader-body{order:1}
+ .reader-top{padding:.58rem 0}
+ #reader-kind{font-size:.775rem}
+ #reader-title{font-size:1.75rem}
+ .reader-steps{margin-top:1.2rem}
+ .flow{flex-direction:column;gap:0;align-items:stretch}
+ .flow li{min-height:0;padding:.72rem 1rem;font-size:.93rem}
+ .flow li+li:before{content:"↓";top:0;left:50%;font-size:1rem}
+ .reader-nav button{font-size:.94rem;gap:.35rem}
+ .reader-nav{gap:.45rem;padding:.32rem 0}
+}
+@media(max-width:38rem){
+ #cases{grid-template-columns:1fr;gap:0}
+
+ .case summary{grid-template-columns:32% minmax(0,1fr) 1.8rem;gap:.78rem;padding:1.05rem 0}
+ .case .art-wrap{grid-column:1;margin:0;border-radius:4px}
+ .case .toggle{width:1.8rem;height:1.8rem}
+ .case .toggle svg{width:1rem}
+ .case .case-summary{display:none}
+ .case .type{font-size:.68rem;line-height:1.23;letter-spacing:.008em}
+ .case-title{font-size:clamp(1.05rem,4.42vw,1.23rem);line-height:1.16;letter-spacing:-.035em}
+ .case-copy{gap:.35rem}
+ .case{border-top:none}
+ .case:not([hidden])~.case:not([hidden]){border-top:1px solid var(--line)}
+ .expanded{margin:0 0 1rem}
+ .reader-nav .position{font-size:.77rem}
 }
 .band{display:grid;grid-template-columns:30% minmax(0,1fr);column-gap:4%;padding-block:clamp(3rem,6vw,5.5rem);border-top:1.4px solid var(--ink)}
 #experience{margin-top:4.6rem}
@@ -158,6 +224,10 @@ footer{background:var(--ink);color:var(--paper)}
 .end span{margin-right:auto;color:#d2d3cf}
 .end a:hover,.address a:hover{color:#ff9069}
 footer :focus-visible{outline-color:#ff9069}
+@media (min-width:47.01rem) and (max-width:71rem){
+ .section-header{flex-direction:column;align-items:start;gap:1.2rem}
+ .sort{align-self:stretch;justify-content:space-between}
+}
 @media(max-width:70rem){
  :root{--wrap:90%;--nav-height:4.6rem}
  #navigation{gap:1.5rem}
@@ -169,9 +239,6 @@ footer :focus-visible{outline-color:#ff9069}
  .actions{gap:1.4rem;margin-top:1.5rem}
  .band{grid-template-columns:25% 71%}
  .job-head{align-items:flex-start;flex-direction:column-reverse;gap:.4rem}
- .row summary{grid-template-columns:2rem minmax(0,1fr) 7.5rem auto}
- .row .expanded{margin-left:3.3rem;margin-right:9rem}
- .row .type{padding-right:.5rem}
 }
 @media(max-width:55rem){
  :root{--wrap:91%}
@@ -190,8 +257,6 @@ footer :focus-visible{outline-color:#ff9069}
  .section-side .resume{font-size:.965rem;gap:.42rem}
  .portrait{max-width:95%}
  dl>div{grid-template-columns:10.8rem minmax(0,1fr)}
- .row summary{gap:.85rem}
- .row .expanded{margin-left:2.85rem}
 }
 @media(max-width:47rem){
  :root{--nav-height:4.05rem;--wrap:calc(100% - 2.6rem)}
@@ -217,26 +282,14 @@ footer :focus-visible{outline-color:#ff9069}
  .portfolio{padding-top:1.75rem}
  .section-header{position:relative;display:block;margin-bottom:1.2rem}
  .sort{margin-top:.75rem}
- #filter-group{gap:clamp(.7rem,3.4vw,1.55rem)}
- #filter-group button{font-size:clamp(.875rem,3.8vw,1rem);white-space:nowrap}
+ #filter-group{width:100%;justify-content:space-between;gap:.28rem}
+ #filter-group button{font-size:clamp(.875rem,3.53vw,1rem);white-space:nowrap;padding-inline:0}
  .search-toggle{position:absolute;right:0;top:0}
  .search-toggle:before{display:none}
  #searchbar{display:grid;grid-template-columns:1fr auto;gap:.55rem .8rem;padding:.65rem .9rem;margin-bottom:1.2rem}
  #searchbar label{grid-column:1/-1}
  #searchbar input{width:100%}
- #cases{display:block}
- .featured{padding-bottom:1.85rem}
- .featured summary{gap:1rem .55rem}
- .case-title{font-size:clamp(1.34rem,5.6vw,1.6rem)}
- .case-copy{gap:.45rem}
  .case-summary,.expanded p,.jobs article>p:not(.company),.bio>p{font-size:1rem}
- .row summary{padding:1.3rem 0;grid-template-columns:minmax(0,1fr) auto;gap:.7rem;align-items:start}
- .case-icon,.row .type{display:none}
- .toggle{width:2.2rem;height:2.2rem}
- .row .case-copy{gap:.4rem}
- .row .case-title{font-size:1.25rem}
- .expanded{margin-top:1rem}
- .row .expanded{margin:0 0 1.6rem}
  .band{display:block;padding-block:2.5rem}
  #experience{margin-top:1.5rem}
  .section-side{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.9rem}
@@ -253,6 +306,11 @@ footer :focus-visible{outline-color:#ff9069}
  .address a{font-size:clamp(1.1rem,5.6vw,1.8rem)}
  .end{font-size:.875rem;gap:1rem;padding:1.4rem 0 1.5rem}
 }
+@media (max-width:38rem){
+ #filter-group{display:grid;grid-template-columns:1.16fr 1fr 1fr;gap:.1rem .5rem}
+ #filter-group button{padding-inline:.05rem;white-space:normal;line-height:1.2;text-wrap:balance}
+ #filter-group button:after{left:10%;width:80%}
+}
 @media (max-width:26rem){
  #experience .section-side .resume{display:none}
 }
@@ -263,8 +321,12 @@ footer :focus-visible{outline-color:#ff9069}
  .actions .button{padding:.65rem .84rem}
  .location:before,.total,.role svg{display:none}
  .location{font-size:.75rem}
- #filter-group{gap:clamp(.5rem,2.8vw,.84rem)}
+ #filter-group{gap:.15rem}
+ #filter-group button{letter-spacing:-.035em}
  .end{font-size:.83rem;gap:.75rem}
+}
+@media (max-width:19.9rem){
+ #filter-group{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 .85rem}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
@@ -278,13 +340,43 @@ footer :focus-visible{outline-color:#ff9069}
  h1{font-size:3rem;letter-spacing:-.05em}
  h1 br{display:none}
  .case,.jobs article{break-inside:avoid}
- .featured{padding-bottom:1rem}
- .row summary{padding-block:.8rem}
+ .case{margin-bottom:1rem}
+ .case summary{display:block}.art-wrap{display:none}
  #experience{margin-top:1rem}
  footer{color:#111;background:white}
 }
 
 .jobs article strong{color:var(--ink);font-weight:700}
+
+.cv-pair,.ats{display:flex;align-items:center}
+.cv-pair{gap:1.05rem}
+.ats{font-weight:700;font-size:.98rem;letter-spacing:-.018em;min-height:44px;gap:.6rem;text-underline-offset:.32rem;text-decoration:underline;text-decoration-color:var(--red)}
+.ats:hover{color:var(--rust)}
+.actions{column-gap:1.3rem;row-gap:.55rem;flex-wrap:wrap}
+.actions .social{position:relative}
+.actions .social:before{position:absolute;content:"";height:1.3rem;left:-.7rem;border-left:1px solid var(--line)}
+.section-side .cv-pair{margin-top:1rem;flex-direction:column;align-items:flex-start;gap:0}
+#experience .section-side .resume{display:inline-flex;margin:0;min-height:44px}
+@media (max-width:63rem){
+ .actions .button{padding:.8rem .95rem}
+ .actions .cv-pair{gap:.8rem}
+ .actions .social{font-size:0;gap:0;width:2rem;min-width:30px}
+ .actions .social svg{width:24px;height:24px}
+}
+@media(max-width:47rem){
+ #experience .section-side{display:block}
+ #experience .section-side .cv-pair{flex-direction:row;flex-wrap:wrap;gap:.2rem 1.25rem;margin-top:.65rem}
+ .section-side .cv-pair .resume,.section-side .ats{font-size:.94rem;gap:.4rem}
+}
+@media(max-width:23.8rem){
+ .actions .cv-pair{gap:.62rem}
+ .actions .button{font-size:.91rem;padding:.65rem .7rem}
+ .actions .ats{font-size:.875rem}
+ .actions{column-gap:.68rem}
+ .actions .social:before{display:none}
+ .section-side .cv-pair .resume,.section-side .ats{font-size:.88rem}
+ #experience .section-side .cv-pair{column-gap:1rem}
+}
 
 </style>
 </head>
@@ -301,162 +393,247 @@ footer :focus-visible{outline-color:#ff9069}
 <main id="content">
  <section class="hero wrap" aria-labelledby="name">
   <div class="intro">
-   <div class="role mono"><svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><path d="M0 11h6l4-8 6 14 4-10 2 4h6" fill="none" stroke="currentColor" stroke-width="2.3"/></svg>Systems Administrator &amp; NOC Support</div>
+   <div class="role mono"><svg width="28" height="20" viewBox="0 0 28 20" aria-hidden="true"><path d="M0 11h6l4-8 6 14 4-10 2 4h6" fill="none" stroke="currentColor" stroke-width="2.3"/></svg>Systems Administrator · NOC Support</div>
    <h1 id="name">Jerdenn <br>Calag<span>.</span></h1>
-   <p>I look after 12 cloud servers and 48+ applications. I troubleshoot outages and build tools that help our teams handle calls, follow up on leads and resolve tickets.</p>
-   <div class="actions"><a class="button resume" data-cv href="./Jerdenn_Calag_Resume.pdf" download="Jerdenn_Calag_Resume.pdf"><svg class="symbol ico-download" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download résumé</a><a class="social" href="https://www.linkedin.com/in/jerdenn-calag-70a075282/" target="_blank" rel="noopener noreferrer"><svg class="symbol ico-linkedin" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2" stroke="none" fill="currentColor"/><g fill="var(--paper)" stroke="none"><circle cx="7" cy="7" r="1.5"/><rect x="5.65" y="9.7" width="2.7" height="8.7"/><path d="M10.3 9.7h2.6v1.2c2-2.6 6.1-1.7 6.1 2v5.5h-2.7v-5.1c0-1.9-3.3-2.3-3.3.3v4.8h-2.7z"/></g></svg> LinkedIn</a></div>
+   <p>I manage 12 cloud servers and 48+ applications. I support DocDX and GoSafer remotely, from Google Workspace accounts to camera and access control issues. I also build tools for support and marketing teams.</p>
+   <div class="actions"><div class="cv-pair"><a class="button resume" data-cv="photo" href="./Jerdenn_Calag_Professional_Resume_2026-12-19.pdf" download="Jerdenn_Calag_Professional_Resume_2026-12-19.pdf" title="Download résumé with photo (PDF)"><svg class="symbol ico-download" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download résumé</a><a class="ats" data-cv="ats" href="./Jerdenn_Calag_ATS_Resume_2026-12-19.pdf" download="Jerdenn_Calag_ATS_Resume_2026-12-19.pdf" title="Download text-only résumé (PDF)" aria-label="Download ATS résumé (PDF)">ATS PDF</a></div><a class="social" aria-label="LinkedIn" href="https://www.linkedin.com/in/jerdenn-calag-70a075282/" target="_blank" rel="noopener noreferrer"><svg class="symbol ico-linkedin" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2" stroke="none" fill="currentColor"/><g fill="var(--paper)" stroke="none"><circle cx="7" cy="7" r="1.5"/><rect x="5.65" y="9.7" width="2.7" height="8.7"/><path d="M10.3 9.7h2.6v1.2c2-2.6 6.1-1.7 6.1 2v5.5h-2.7v-5.1c0-1.9-3.3-2.3-3.3.3v4.8h-2.7z"/></g></svg> LinkedIn</a></div>
   </div>
   <div class="hero-art"><img width="1402" height="1122" fetchpriority="high" src="./media/server.webp" alt="Ink illustration of a monitor, network switches and orange patch cables."></div>
  </section>
  <section class="wrap portfolio" id="work" aria-labelledby="work-title">
+  <span id="healthcare-it" class="group-anchor" aria-hidden="true"></span><span id="remote-support" class="group-anchor" aria-hidden="true"></span>
   <div class="section-header">
    <h2 id="work-title">Selected work</h2>
    <div class="sort">
     <div id="filter-group" role="group" aria-label="Filter projects">
-     <button type="button" aria-pressed="true" data-category="All">All <span class="total">13</span></button>
-     <button type="button" aria-pressed="false" data-category="Network ops">Network ops</button>
+     <button type="button" aria-pressed="true" data-category="All">All <span class="total">18</span></button>
+     <button type="button" aria-pressed="false" data-category="IT &amp; NOC">IT &amp; NOC</button>
+     <button type="button" aria-pressed="false" data-category="Healthcare IT">Healthcare IT</button>
+     <button type="button" aria-pressed="false" data-category="Remote Security Support" id="security-filter" aria-label="Remote Security Support">Remote <span class="wide-label">Security </span>Support</button>
      <button type="button" aria-pressed="false" data-category="Automation">Automation</button>
-     <button type="button" aria-pressed="false" data-category="Web apps">Web apps</button>
+     <button type="button" aria-pressed="false" data-category="Marketing">Marketing</button>
     </div>
     <button class="search-toggle" type="button" aria-label="Search projects" aria-expanded="false" aria-controls="searchbar"><svg class="symbol ico-search" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></svg><svg class="symbol ico-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
    </div>
   </div>
   <div id="searchbar" hidden>
    <label for="query">Search projects or tools</label>
-   <input id="query" type="search" autocomplete="off" placeholder="Try Votel, CRM or Grafana">
+   <input id="query" type="search" autocomplete="off" placeholder="Try Google Workspace, Brivo or Votel">
    <button class="reset" type="button">Clear</button>
   </div>
-  <p class="sr-only" id="count" role="status" aria-live="polite">13 projects</p>
-  <div id="cases"><details class="case featured" id="server-monitoring" data-kind="Network ops">
+  <p class="sr-only" id="count" role="status" aria-live="polite">18 projects</p>
+  <div id="cases"><details class="case" id="server-monitoring" data-kind="IT &amp; NOC">
  <summary>
-   <span class="case-art trace" aria-hidden="true"></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Server monitoring and alerts</span><span class="case-summary">I built a 24-panel Grafana dashboard and set up Telegram alerts for server and container issues.</span></span>
-   <span class="type mono">Network ops</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-0" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">IT &amp; NOC</span>
+  <span class="case-title" role="heading" aria-level="3">Server monitoring</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I built a 24-panel Grafana dashboard and set up Telegram alerts for failed containers.</span>
  </summary>
- <div class="expanded"><p>When a container fails, I need to know which server it was running on and what happened just before the alert.</p><p>I used Promtail to send logs to Loki and added them to Grafana alongside Prometheus metrics. When Alertmanager sends a Telegram alert, I can check the affected host and time window, then verify that the service has recovered.</p><p class="stack"><strong>Tools</strong> Grafana, Prometheus, Loki, Promtail, Alertmanager, Telegram</p></div>
+ <div class="expanded"><div class="narrative"><p>I built a 24-panel Grafana dashboard for the servers I manage. When a container fails, I can see which host it was running on and what happened just before the alert.</p><p>I used Promtail to send logs to Loki and added them to Grafana alongside Prometheus metrics. When Alertmanager sends a Telegram alert, I can check the affected host and time window, then verify that the service has recovered.</p></div>
+ <p class="stack"><strong>Tools</strong> Grafana, Prometheus, Loki, Promtail, Alertmanager, Telegram</p><ol class="flow" aria-label="Workflow"><li>Container alert</li><li>Logs and metrics</li><li>Recovery check</li></ol></div>
 </details>
-<details class="case featured" id="mail-migration" data-kind="Network ops">
+<details class="case" id="docdx-workspace" data-kind="Healthcare IT">
  <summary>
-   <span class="case-art letters" aria-hidden="true"></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Moving 300+ GB of email</span><span class="case-summary">I moved mailboxes for three brands to Google Workspace and switched incoming mail to the new accounts.</span></span>
-   <span class="type mono">Network ops</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-1" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Healthcare IT</span>
+  <span class="case-title" role="heading" aria-level="3">DocDX staff accounts</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I manage Google Workspace accounts, permissions and email for clinic staff working across devices.</span>
  </summary>
- <div class="expanded"><p>I led the move from Microsoft 365 to Google Workspace across four business entities. That included SharePoint transfers and changes to user accounts and device management.</p><p>For the IMAP migration, I tuned Dovecot, checked for duplicate messages and moved over 300 GB of mail. I changed the MX records in Cloudflare, checked SPF, DKIM and DMARC, and documented the results for each brand.</p><p class="stack"><strong>Tools</strong> Microsoft 365, Google Workspace, Dovecot, IMAP, Cloudflare</p></div>
+ <div class="expanded"><div class="narrative"><p>At DocDX, I set up Google Workspace accounts for new staff, update permissions and help people get back into Gmail when they have trouble signing in.</p><p>I also support providers remotely on Chromebooks. If a tool won’t open, I check which Google account is signed in and whether that account has access. Then I walk the provider through opening the tool on their device.</p></div>
+ <p class="stack"><strong>Tools</strong> Google Workspace, Gmail, Google Admin console, ChromeOS</p><ol class="flow" aria-label="Workflow"><li>Account setup</li><li>Access checks</li><li>Sign-in support</li></ol></div>
 </details>
-<details class="case row" id="votel-agents" data-kind="Automation">
+<details class="case" id="access-control" data-kind="Remote Security Support">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-headset" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-3a9 9 0 0 1 18 0v6a4 4 0 0 1-4 4h-4"/><rect x="3" y="10" width="4.5" height="7.5" rx="1.4"/><rect x="16.5" y="10" width="4.5" height="7.5" rx="1.4"/><path d="M13 21h-2"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Votel voice agents and SMS follow-up</span><span class="case-summary">I set up AI agents to collect caller details and built a Votel workflow that sends a text after an incoming call.</span></span>
-   <span class="type mono">Automation</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-2" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Remote security support</span>
+  <span class="case-title" role="heading" aria-level="3">GoSafer access control</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I manage door and gate schedules remotely and help customers with key fobs in Brivo and Alarm.com.</span>
  </summary>
- <div class="expanded"><p>I used incoming calls to trigger an automatic text to the caller. I tested SMS delivery separately from the voice agent so I could tell which step needed attention.</p><p>For lead capture, I checked both the contact record and the callback task. That caught a handoff issue on a test call. The agent had saved the contact details, but the team had no reminder to call back.</p><p class="stack"><strong>Tools</strong> Votel.ai, AI voice agents, SMS, lead capture</p></div>
+ <div class="expanded"><div class="narrative"><p>I support GoSafer customers remotely using Brivo and Alarm.com. One customer needed to let a service provider through a gate for just one hour. I set up a schedule in Alarm.com that limited access to the requested window and confirmed the change with our team.</p><p>I also troubleshoot key fobs that won’t register. In one case, the system flagged an unknown format. I checked the fob details against the range the installer provided.</p></div>
+ <p class="stack"><strong>Tools</strong> Brivo, Alarm.com, access schedules, key fobs</p><ol class="flow" aria-label="Workflow"><li>Customer request</li><li>Access schedule</li><li>Team confirmation</li></ol></div>
 </details>
-<details class="case row" id="elevate-crm" data-kind="Web apps">
+<details class="case" id="votel-agents" data-kind="Marketing">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-records" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="10" r="2"/><path d="M5 16a3 3 0 0 1 6 0m3-7h5m-5 4h5"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Lead handoffs in the Elevate Calls CRM</span><span class="case-summary">I tested how new inquiries entered the support queue and reviewed the rules for assigning leads.</span></span>
-   <span class="type mono">Web apps</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-3" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Marketing technology</span>
+  <span class="case-title" role="heading" aria-level="3">Votel voice agents</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I built agents to capture caller details and a workflow that sends a text after an incoming call.</span>
  </summary>
- <div class="expanded"><p>The Elevate Calls CRM brings customer records, leads and service requests together. When an inquiry comes in, someone needs to know it’s theirs to handle.</p><p>I checked which fields the CRM records for each lead and what triggers a follow-up. I also emailed test requests to the queue and asked the support team to check where they landed and who could pick them up.</p><p class="stack"><strong>Tools</strong> Elevate Calls CRM, email, support queue</p></div>
+ <div class="expanded"><div class="narrative"><p>I set up Votel voice agents to collect caller details and built an SMS follow-up for incoming calls. I tested the voice and text steps separately so I could tell where a lead was getting lost.</p><p>On one test call the agent captured the caller’s details, but the callback queue stayed empty. Checking both places helped me identify the missing follow-up task.</p></div>
+ <p class="stack"><strong>Tools</strong> Votel.ai, AI voice agents, SMS, lead capture</p><ol class="flow" aria-label="Workflow"><li>Incoming call</li><li>Lead capture</li><li>SMS follow-up</li></ol></div>
 </details>
-<details class="case row" id="website-leads" data-kind="Automation">
+<details class="case" id="elevate-crm" data-kind="Automation">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-contact" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="4"/><path d="M2 20a6.5 6.5 0 0 1 13 0m0-9 2.3 2.3L22 8"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Callback requests for GoSafer and DocDX</span><span class="case-summary">I set up two website assistants, trained them on each business’s FAQs and tested how they captured leads.</span></span>
-   <span class="type mono">Automation</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-4" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Development &amp; automation</span>
+  <span class="case-title" role="heading" aria-level="3">Elevate Calls CRM</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I tested where new inquiries landed and checked how the CRM assigned leads to the team.</span>
  </summary>
- <div class="expanded"><p>I configured each assistant with its own answers, callback instructions and lead scoring rules. For example, the clinic assistant can point a visitor to the booking page or take a request for a callback.</p><p>For DocDX, I added seven FAQs and corrected the scoring weights so they added up to 100%. I used test conversations on both websites to check that a visitor could request a callback and that the right team received the transcript.</p><p class="stack"><strong>Tools</strong> Knock Knock AI, WordPress, lead scoring, email</p></div>
+ <div class="expanded"><div class="narrative"><p>The Elevate Calls CRM brings customer records, leads and service requests together. When an inquiry comes in, someone needs to know it’s theirs to handle.</p><p>I checked which fields the CRM records for each lead and what triggers a follow-up. I also emailed test requests to the queue and asked the support team to check where they landed and who could pick them up.</p></div>
+ <p class="stack"><strong>Tools</strong> Elevate Calls CRM, email, support queue</p><ol class="flow" aria-label="Workflow"><li>New inquiry</li><li>Routing rules</li><li>Assigned queue</li></ol></div>
 </details>
-<details class="case row" id="lead-alerts" data-kind="Automation">
+<details class="case" id="support-widget" data-kind="IT &amp; NOC">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-relay" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8.5" width="6.5" height="6.5" rx="1.6"/><rect x="16" y="2" width="6" height="6" rx="1.5"/><rect x="16" y="16" width="6" height="6" rx="1.5"/><path d="M8.5 12h3.7M16 5h-2.5a1.3 1.3 0 0 0-1.3 1.3v11.4a1.3 1.3 0 0 0 1.3 1.3H16"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">New lead alerts in Google Chat</span><span class="case-summary">When the direct webhook failed, I used Pabbly Connect to deliver website inquiries to Google Chat.</span></span>
-   <span class="type mono">Automation</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-5" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">IT support</span>
+  <span class="case-title" role="heading" aria-level="3">Live support chat</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I built a chat widget so DocDX and GoSafer staff could pick up website conversations in FreeScout.</span>
  </summary>
- <div class="expanded"><ol class="flow" aria-label="Workflow"><li>Website chat</li><li>Pabbly Connect</li><li>Google Chat</li></ol><p>I built separate notification workflows for GoSafer Security and DocDX. For GoSafer, I submitted a callback request and checked that the team could see the conversation in Google Chat.</p><p>For DocDX, I tested two alerts in a dedicated test space. One arrived when the site captured a lead and the other when the chat ended. I checked both messages in Google Chat to make sure they reached their destination.</p><p class="stack"><strong>Tools</strong> Knock Knock AI, webhooks, Pabbly Connect, Google Chat</p></div>
+ <div class="expanded"><div class="narrative"><p>I built the Arclyn IT support center with separate workspaces for DocDX and GoSafer Security. Each team has its own instructions, knowledge base and conversations.</p><p>The widget answers common questions and collects contact details. I connected it to FreeScout so agents can take over a conversation in their usual inbox. Redis and BullMQ handle background tasks.</p></div>
+ <p class="stack"><strong>Tools</strong> Next.js, TypeScript, PostgreSQL, Redis, BullMQ, OpenAI API, FreeScout</p><ol class="flow" aria-label="Workflow"><li>Website chat</li><li>Support inbox</li><li>Agent reply</li></ol></div>
 </details>
-<details class="case row" id="proposal-intake" data-kind="Web apps">
+<details class="case" id="docdx-scheduling" data-kind="Healthcare IT">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-draft" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9M8 7h3m-3 4h1m-1 6h2"/><path d="M12 14l.8-3.6 6.9-6.9a1.9 1.9 0 0 1 2.7 2.7l-6.9 6.9L12 14Z"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">From a bid request to a proposal draft</span><span class="case-summary">I built an intake tool for the GoSafer CRM that turns emailed bid requests into editable drafts.</span></span>
-   <span class="type mono">Web apps</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-6" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Healthcare IT</span>
+  <span class="case-title" role="heading" aria-level="3">DocDX scheduling tests</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I used the athenahealth API to check available appointment slots for a provider in a test environment.</span>
  </summary>
- <div class="expanded"><ol class="flow" aria-label="Workflow"><li>Bid request</li><li>Draft queue</li><li>Staff review</li></ol><p>I built a Gmail connector with read-only access and a review queue for incoming proposal requests. The person preparing the bid can open the draft, check the scope and edit it before approval.</p><p>I also built a connector for BuildingConnected to import bid opportunities and check for duplicates. All six local connector tests and all four tests for the standalone proposal builder passed.</p><p class="stack"><strong>Tools</strong> Gmail API, OAuth, BuildingConnected, Next.js, NestJS, PostgreSQL</p></div>
+ <div class="expanded"><div class="narrative"><p>I tested the scheduling API in athenahealth’s preview environment for DocDX. I used Postman to retrieve the practice’s departments, then checked the appointments and available slots for a provider.</p><p>I verified that the API returned booked appointments separately from open slots. That let me check which times a booking page could offer. I used test data for these checks.</p></div>
+ <p class="stack"><strong>Tools</strong> athenahealth API, Postman, OAuth 2.0</p><ol class="flow" aria-label="Workflow"><li>Department</li><li>Provider</li><li>Open slots</li></ol></div>
 </details>
-<details class="case row" id="dns-routing" data-kind="Network ops">
+<details class="case" id="team-alerts" data-kind="Automation">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-globe" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.25" ry="9.5"/><path d="M2.5 12h19"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">One website, two different destinations</span><span class="case-summary">I fixed a DNS mismatch that sent visitors to a different site when they typed www.</span></span>
-   <span class="type mono">Network ops</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-7" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Development &amp; automation</span>
+  <span class="case-title" role="heading" aria-level="3">Help desk alerts</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I brought 3CX voicemail and FreeScout tickets into Google Chat so staff could check both in one place.</span>
  </summary>
- <div class="expanded"><p>The www address went through Bunny CDN, while the root domain followed a different route. I checked the Cloudflare records and the server each address pointed to.</p><p>I corrected the routing, kept the staging site separate and tested both addresses. Visitors now reach the same live site either way.</p><p class="stack"><strong>Tools</strong> Cloudflare, DNS, Bunny CDN</p></div>
+ <div class="expanded"><div class="narrative"><p>I connected FreeScout to Google Chat through Pabbly Connect and wrote a Node.js webhook for 3CX voicemail.</p><p>I used Google Chat cards to display voicemail notifications alongside ticket alerts. The team can spot new messages without checking two separate inboxes.</p></div>
+ <p class="stack"><strong>Tools</strong> 3CX, FreeScout, Google Chat, Node.js, Pabbly Connect</p><ol class="flow" aria-label="Workflow"><li>Call or ticket</li><li>Webhook</li><li>Google Chat</li></ol></div>
 </details>
-<details class="case row" id="team-alerts" data-kind="Automation">
+<details class="case" id="camera-playback" data-kind="Remote Security Support">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-phone" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3H4a1.5 1.5 0 0 0-1.5 1.6A17.5 17.5 0 0 0 19.4 21.5 1.5 1.5 0 0 0 21 20v-3.2l-5-2.2-2.1 2a14 14 0 0 1-6.5-6.5l2-2.1L7 3Z"/><path d="M14 7a4 4 0 0 1 3 3m-3-7a8 8 0 0 1 7 7"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Voicemail and ticket alerts in Google Chat</span><span class="case-summary">Support staff can see new 3CX voicemails and FreeScout tickets in the same place.</span></span>
-   <span class="type mono">Automation</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-a pos-8" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Remote security support</span>
+  <span class="case-title" role="heading" aria-level="3">CCTV playback support</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">A GoSafer customer could see live video but couldn’t review recordings. I checked the recorder remotely.</span>
  </summary>
- <div class="expanded"><p>I connected FreeScout to Google Chat through Pabbly Connect and wrote a Node.js webhook for 3CX voicemail.</p><p>I used Google Chat cards to display voicemail notifications alongside ticket alerts. The team can spot new messages without checking two separate inboxes.</p><p class="stack"><strong>Tools</strong> 3CX, FreeScout, Google Chat, Node.js, Pabbly Connect</p></div>
+ <div class="expanded"><div class="narrative"><p>A GoSafer customer could see live video but couldn’t play back recordings. I confirmed the live feeds were working remotely. That narrowed the problem down to recording or playback, so I checked the network video recorder (NVR).</p><p>The NVR showed 0 GB of storage. I explained the finding to the customer and recommended that a technician check the recorder and its drive on site.</p></div>
+ <p class="stack"><strong>Tools</strong> CCTV, IP cameras, network video recorder (NVR)</p><ol class="flow" aria-label="Workflow"><li>Live feed</li><li>NVR storage</li><li>Field referral</li></ol></div>
 </details>
-<details class="case row" id="freescout" data-kind="Web apps">
+<details class="case" id="mail-migration" data-kind="IT &amp; NOC">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-message" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-8l-6 3v-4a3 3 0 0 1-1-2V6a3 3 0 0 1 3-3Z"/><path d="M7 8h10M7 13h6"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">A writing assistant inside FreeScout</span><span class="case-summary">Agents can summarize a long ticket, draft a reply or revise their own wording without leaving the inbox.</span></span>
-   <span class="type mono">Web apps</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-b pos-0" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">IT &amp; NOC</span>
+  <span class="case-title" role="heading" aria-level="3">Moving 300+ GB of email</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I moved mailboxes for three brands to Google Workspace and verified delivery to the new accounts.</span>
  </summary>
- <div class="expanded"><p>Reading a long email thread takes time, especially when another agent handled the earlier replies. I built a PHP module that brings the Gemini API into the FreeScout ticket view.</p><p>The agent chooses whether to request a summary, a suggested reply or a rewrite. The draft stays in the ticket so the person handling it can check the details and decide what to send.</p><p class="stack"><strong>Tools</strong> PHP, FreeScout, Gemini API</p></div>
+ <div class="expanded"><div class="narrative"><p>I led the move from Microsoft 365 to Google Workspace across four business entities. That included SharePoint transfers and changes to user accounts and device management.</p><p>For the IMAP migration, I tuned Dovecot, checked for duplicate messages and moved over 300 GB of mail. I changed the MX records in Cloudflare, checked SPF, DKIM and DMARC, and documented the results for each brand.</p></div>
+ <p class="stack"><strong>Tools</strong> Microsoft 365, Google Workspace, Dovecot, IMAP, Cloudflare</p><ol class="flow" aria-label="Workflow"><li>Mailbox transfer</li><li>DNS changes</li><li>Delivery checks</li></ol></div>
 </details>
-<details class="case row" id="onboarding" data-kind="Automation">
+<details class="case" id="alarm-support" data-kind="Remote Security Support">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-checklist" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m2 6 2 2 4-5m-6 9 2 2 4-5m-6 9 2 2 4-5M11 6h10M11 12h10M11 18h10"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">New hire checklists for six roles</span><span class="case-summary">A Google Sheets tool creates a 23-task checklist for each of six roles.</span></span>
-   <span class="type mono">Automation</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-b pos-1" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Remote security support</span>
+  <span class="case-title" role="heading" aria-level="3">Fire alarm event review</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">When a GoSafer customer reported beeping in several rooms, I reviewed the event history and arranged field support.</span>
  </summary>
- <div class="expanded"><p>Someone setting up a new hire selects the position in Google Sheets. A script creates the checklist for that role, including account setup, equipment and access approvals.</p><p>I used Google Apps Script to generate the lists and documented setup steps in ScribeHow so staff can follow the same process for the next hire.</p><p class="stack"><strong>Tools</strong> Google Sheets, Google Apps Script, ScribeHow</p></div>
+ <div class="expanded"><div class="narrative"><p>A GoSafer customer contacted us about a fire alarm panel. The monitoring history showed a pattern of trouble and restore signals. Each time the fault cleared, it came back.</p><p>I compared the event history with the rooms staff had flagged. I requested a site visit and passed those details to the field team.</p></div>
+ <p class="stack"><strong>Tools</strong> Becklar, alarm event history, service tickets</p><ol class="flow" aria-label="Workflow"><li>Customer report</li><li>Event review</li><li>Service request</li></ol></div>
 </details>
-<details class="case row" id="support-widget" data-kind="Web apps">
+<details class="case" id="onboarding" data-kind="Automation">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-widget" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M3 8h18m-15-2.3h.1m2.5 0h.1m2.5 0h.1"/><path d="m9 12-2 2 2 2m6-4 2 2-2 2"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">Website chat for two support teams</span><span class="case-summary">I built a chat widget for DocDX and GoSafer Security that lets staff take over a conversation in FreeScout.</span></span>
-   <span class="type mono">Web apps</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-b pos-2" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Development &amp; automation</span>
+  <span class="case-title" role="heading" aria-level="3">New hire checklists</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I built a Google Sheets tool that generates a 23-task onboarding checklist for each of six roles.</span>
  </summary>
- <div class="expanded"><p>I built the Arclyn IT support center with separate workspaces for DocDX and GoSafer Security. Each team has its own instructions, knowledge base and conversations.</p><p>The widget answers common questions and collects contact details. I connected it to FreeScout so agents can take over a conversation in their usual inbox. Redis and BullMQ handle background tasks.</p><p class="stack"><strong>Tools</strong> Next.js, TypeScript, PostgreSQL, Redis, BullMQ, OpenAI API, FreeScout</p></div>
+ <div class="expanded"><div class="narrative"><p>Someone setting up a new hire selects the position in Google Sheets. A script creates the checklist for that role, including account setup, equipment and access approvals.</p><p>I used Google Apps Script to generate the lists and documented setup steps in ScribeHow so staff can follow the same process for the next hire.</p></div>
+ <p class="stack"><strong>Tools</strong> Google Sheets, Google Apps Script, ScribeHow</p><ol class="flow" aria-label="Workflow"><li>Role selection</li><li>Apps Script</li><li>Setup checklist</li></ol></div>
 </details>
-<details class="case row" id="phishshield" data-kind="Web apps">
+<details class="case" id="website-leads" data-kind="Marketing">
  <summary>
-   <span class="case-icon"><svg class="symbol ico-shield" aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 3v6c0 5.4-3 8-8 11-5-3-8-5.6-8-11V5Z"/><path d="m8.7 11.5 2.4 2.5 4.6-5"/></svg></span>
-   <span class="case-copy"><span class="case-title" role="heading" aria-level="3">PhishShield training for support agents</span><span class="case-summary">I created 30 interactive questions about suspicious senders, lookalike domains and unsafe links.</span></span>
-   <span class="type mono">Web apps</span>
-   <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="art-wrap"><span class="case-art plate-b pos-3" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Marketing technology</span>
+  <span class="case-title" role="heading" aria-level="3">Website callbacks</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I set up website assistants for DocDX and GoSafer and tested how each team received callback requests.</span>
  </summary>
- <div class="expanded"><p>I based the exercises on the kinds of messages our agents see at work. Each question asks the reader to decide whether a message looks trustworthy.</p><p>The questions get harder over three levels. Staff start with obvious warning signs and work up to small details, like a single changed letter in a sender’s domain.</p><p class="stack"><strong>Tools</strong> PhishShield, phishing awareness, staff training</p></div>
+ <div class="expanded"><div class="narrative"><p>I configured each assistant with its own answers, callback instructions and lead scoring rules. For example, the clinic assistant can point a visitor to the booking page or take a request for a callback.</p><p>For DocDX, I added seven FAQs and corrected the scoring weights so they added up to 100%. I used test conversations on both websites to check that a visitor could request a callback and that the right team received the transcript.</p></div>
+ <p class="stack"><strong>Tools</strong> Knock Knock AI, WordPress, lead scoring, email</p><ol class="flow" aria-label="Workflow"><li>Visitor question</li><li>Callback request</li><li>Team inbox</li></ol></div>
+</details>
+<details class="case" id="dns-routing" data-kind="IT &amp; NOC">
+ <summary>
+  <span class="art-wrap"><span class="case-art plate-b pos-4" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">IT &amp; NOC</span>
+  <span class="case-title" role="heading" aria-level="3">Fixing a DNS mismatch</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I fixed a routing issue that sent visitors to a different website when they typed www.</span>
+ </summary>
+ <div class="expanded"><div class="narrative"><p>The www address went through Bunny CDN, while the root domain followed a different route. I checked the Cloudflare records and the server each address pointed to.</p><p>I corrected the routing, kept the staging site separate and tested both addresses. Visitors now reach the same live site either way.</p></div>
+ <p class="stack"><strong>Tools</strong> Cloudflare, DNS, Bunny CDN</p><ol class="flow" aria-label="Workflow"><li>Compare records</li><li>Correct routing</li><li>Test both URLs</li></ol></div>
+</details>
+<details class="case" id="freescout" data-kind="IT &amp; NOC">
+ <summary>
+  <span class="art-wrap"><span class="case-art plate-b pos-5" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">IT support</span>
+  <span class="case-title" role="heading" aria-level="3">FreeScout writing assistant</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I built a tool that lets agents summarize long tickets and edit suggested replies without leaving FreeScout.</span>
+ </summary>
+ <div class="expanded"><div class="narrative"><p>Reading a long email thread takes time, especially when another agent handled the earlier replies. I built a PHP module that brings the Gemini API into the FreeScout ticket view.</p><p>The agent chooses whether to request a summary, a suggested reply or a rewrite. The draft stays in the ticket so the person handling it can check the details and decide what to send.</p></div>
+ <p class="stack"><strong>Tools</strong> PHP, FreeScout, Gemini API</p><ol class="flow" aria-label="Workflow"><li>Ticket history</li><li>Gemini draft</li><li>Agent review</li></ol></div>
+</details>
+<details class="case" id="phishshield" data-kind="IT &amp; NOC">
+ <summary>
+  <span class="art-wrap"><span class="case-art plate-b pos-6" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">IT support</span>
+  <span class="case-title" role="heading" aria-level="3">Phishing awareness</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I wrote 30 interactive questions to help support staff spot suspicious senders, domains and links.</span>
+ </summary>
+ <div class="expanded"><div class="narrative"><p>I wrote 30 interactive questions based on the kinds of messages our agents see at work. Each question asks the reader to decide whether a message looks trustworthy.</p><p>The questions get harder over three levels. Staff start with obvious warning signs and work up to small details, like a single changed letter in a sender’s domain.</p></div>
+ <p class="stack"><strong>Tools</strong> PhishShield, phishing awareness, staff training</p><ol class="flow" aria-label="Workflow"><li>Check sender</li><li>Inspect links</li><li>Choose a response</li></ol></div>
+</details>
+<details class="case" id="lead-alerts" data-kind="Marketing">
+ <summary>
+  <span class="art-wrap"><span class="case-art plate-b pos-7" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Marketing technology</span>
+  <span class="case-title" role="heading" aria-level="3">New lead notifications</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I used Pabbly Connect to send website inquiries to Google Chat when the direct webhook failed.</span>
+ </summary>
+ <div class="expanded"><div class="narrative"><p>I built separate notification workflows for GoSafer Security and DocDX. For GoSafer, I submitted a callback request and checked that the team could see the conversation in Google Chat.</p><p>For DocDX, I tested two alerts in a dedicated test space. One arrived when the site captured a lead and the other when the chat ended. I checked both messages in Google Chat to make sure they reached their destination.</p></div>
+ <p class="stack"><strong>Tools</strong> Knock Knock AI, webhooks, Pabbly Connect, Google Chat</p><ol class="flow" aria-label="Workflow"><li>Website chat</li><li>Pabbly Connect</li><li>Google Chat</li></ol></div>
+</details>
+<details class="case" id="proposal-intake" data-kind="Automation">
+ <summary>
+  <span class="art-wrap"><span class="case-art plate-b pos-8" aria-hidden="true"></span></span>
+  <span class="case-copy"><span class="type mono">Development &amp; automation</span>
+  <span class="case-title" role="heading" aria-level="3">Proposal drafts from Gmail</span></span>
+  <span class="toggle"><svg class="symbol ico-plus" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path class="stem" d="M12 4v16"/></svg></span>
+  <span class="case-summary">I built a tool that turns incoming bid requests into editable proposal drafts for the GoSafer team.</span>
+ </summary>
+ <div class="expanded"><div class="narrative"><p>I built a Gmail connector with read-only access and a review queue for incoming proposal requests. The person preparing the bid can open the draft, check the scope and edit it before approval.</p><p>I also built a connector for BuildingConnected to import bid opportunities and check for duplicates. All six local connector tests and all four tests for the standalone proposal builder passed.</p></div>
+ <p class="stack"><strong>Tools</strong> Gmail API, OAuth, BuildingConnected, Next.js, NestJS, PostgreSQL</p><ol class="flow" aria-label="Workflow"><li>Bid request</li><li>Draft queue</li><li>Staff review</li></ol></div>
 </details></div>
   <div class="empty" hidden><p>No matching projects.</p><button class="reset" type="button">Show all projects</button></div>
  </section>
  <section class="wrap band" id="experience" aria-labelledby="exp-title">
-  <div class="section-side"><h2 id="exp-title">Experience</h2><a class="button resume" data-cv href="./Jerdenn_Calag_Resume.pdf" download="Jerdenn_Calag_Resume.pdf"><svg class="symbol ico-download" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download résumé</a></div>
+  <div class="section-side"><h2 id="exp-title">Experience</h2><div class="cv-pair"><a class="button resume" data-cv="photo" href="./Jerdenn_Calag_Professional_Resume_2026-12-19.pdf" download="Jerdenn_Calag_Professional_Resume_2026-12-19.pdf" title="Download résumé with photo (PDF)"><svg class="symbol ico-download" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Résumé with photo</a><a class="ats" data-cv="ats" href="./Jerdenn_Calag_ATS_Resume_2026-12-19.pdf" download="Jerdenn_Calag_ATS_Resume_2026-12-19.pdf" title="Download text-only résumé (PDF)" aria-label="Download ATS résumé (PDF)"><svg class="symbol ico-download" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>ATS résumé</a></div></div>
   <div class="jobs">
    <article><div class="job-head"><h3>Systems Administrator / IT Specialist</h3><span class="dates mono">Nov 2025 – Present</span></div>
     <p class="company">Elevate Calls, Inc. <span>Remote</span></p>
-    <p><strong>Network operations.</strong> I monitor servers in Singapore, Newark and Osaka. When a service goes down, I compare the alert time with Linux and Docker logs to find the cause and confirm recovery. I also manage DNS records, renew TLS certificates and back up MySQL and PostgreSQL databases.</p>
-    <p><strong>Voice and messaging.</strong> I manage 3CX and Telnyx for calls and Twilio for SMS. When a call connects without audio or reaches the wrong extension, I check the 3CX logs and SIP trace. I also investigate suspected toll fraud.</p>
-    <p><strong>Endpoint security.</strong> I rolled out Kickidler data loss prevention on 20+ PCs, set USB restrictions and configured Tailscale for remote access. I manage endpoint policies in Bitdefender GravityZone.</p>
-    <p><strong>Healthcare and security support.</strong> I support DocDX staff with accounts, workstations and phones. At GoSafer Security, I troubleshoot Brivo and Alarm.com access issues and work with field technicians. In one case, live camera feeds worked but playback failed. I checked the recorder, found it showed no available storage and recommended an on-site inspection.</p>
-    <p><strong>Lead follow-up.</strong> I set up Votel voice agents and automated text replies for incoming calls. I also test how the Elevate Calls CRM handles new inquiries and check that website leads reach the right team.</p>
-    <p><strong>Team support.</strong> I write guides in ScribeHow and train staff on common IT tasks. I help the ElevateCalls, DocDX and GoSafer marketing teams with Sociamonials and newsletter delivery.</p></article>
+    <p><strong>DocDX · Remote healthcare IT support.</strong> I administer Google Workspace, set up staff accounts and manage permissions. I help providers with Gmail, Chromebooks and phone issues. I also tested appointment availability in the athenahealth sandbox. <a class="examples" href="#healthcare-it">View DocDX work</a></p>
+    <p><strong>GoSafer Security · Remote security systems support.</strong> I help customers by phone and email with gate access, key fobs, CCTV playback and alarm events. I review the issue remotely and coordinate with field technicians when a site visit is needed. <a class="examples" href="#remote-support">View GoSafer support cases</a></p>
+    <p><strong>Network operations.</strong> I monitor servers in Singapore, Newark and Osaka. During an outage, I compare alerts with Linux and Docker logs to find the cause and verify recovery. I also use 3CX and Telnyx SIP logs to investigate missing audio or call routing errors.</p>
+    <p><strong>Google Workspace migration.</strong> I led the move from Microsoft 365 across four business units, transferred over 300 GB of email and checked delivery across three brands.</p>
+    <p><strong>Remote support.</strong> I use Syncro MSP to monitor devices, install software and troubleshoot PCs remotely. I document and escalate tickets in FreeScout. I also deployed data loss prevention on 20+ PCs and manage Bitdefender policies and Tailscale VPN access.</p>
+    <p><strong>Internal tools.</strong> I connected ticket alerts to Google Chat, built a FreeScout tool that summarizes long email threads and automated new hire checklists for six roles.</p>
+    <p><strong>Marketing support.</strong> I set up Votel voice agents, tested lead routing in the Elevate Calls CRM and helped the ElevateCalls, DocDX and GoSafer teams with Sociamonials and newsletter delivery.</p></article>
    <article><div class="job-head"><h3>IT Supervisor</h3><span class="dates mono">Jun 2024 – Oct 2025</span></div><p class="company">OCAI Tech Solutions <span>On-site</span></p>
     <p>I led the help desk, managed Active Directory and Intune, and supported RingCentral, Microsoft 365 and Google Workspace. I configured VLANs, VPNs and firewall rules, audited equipment and trained new hires on IT policies.</p></article>
    <article><div class="job-head"><h3>IT Support Intern</h3><span class="dates mono">Feb 2024 – Jun 2024</span></div><p class="company">SPLACE BPO <span>On-site</span></p>
@@ -473,12 +650,29 @@ footer :focus-visible{outline-color:#ff9069}
    <h3>Tools I use</h3>
    <dl><div><dt>NOC and monitoring</dt><dd>Grafana, Prometheus, Loki, Alertmanager, Linux logs</dd></div>
    <div><dt>Infrastructure</dt><dd>Linux, Windows Server, Linode, Cloudron, Docker, Nginx, Cloudflare, Tailscale</dd></div>
-   <div><dt>Support and access</dt><dd>FreeScout, SyncroMSP, 3CX, Telnyx, Google Workspace, Microsoft 365, Intune</dd></div>
-   <div><dt>Automation</dt><dd>Votel.ai, Knock Knock AI, Pabbly Connect, Google Chat, webhooks</dd></div>
-   <div><dt>Development</dt><dd>PowerShell, Bash, Python, Node.js, PHP, Apps Script, MySQL, PostgreSQL</dd></div></dl>
+   <div><dt>Healthcare IT</dt><dd>Google Workspace, Gmail, ChromeOS, athenahealth API, Postman</dd></div>
+   <div><dt>Security systems</dt><dd>Brivo, Alarm.com, CCTV, IP cameras, network video recorders (NVRs), Becklar</dd></div>
+   <div><dt>IT support</dt><dd>FreeScout, Syncro MSP, 3CX, Telnyx, Twilio, Microsoft 365, Intune</dd></div>
+   <div><dt>Automation</dt><dd>Apps Script, Pabbly Connect, Google Chat, REST APIs, webhooks</dd></div>
+   <div><dt>Marketing</dt><dd>Votel.ai, Knock Knock AI, Sociamonials, Listmonk, Mailgun</dd></div>
+   <div><dt>Development</dt><dd>PowerShell, Bash, Python, Node.js, PHP, MySQL, PostgreSQL</dd></div></dl>
   </div>
  </section>
 </main>
+<dialog id="reader" aria-labelledby="reader-title">
+ <div class="reader-top"><span class="mono" id="reader-kind"></span><button class="dismiss" aria-label="Close project" type="button" autofocus><svg class="symbol ico-close" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+ <div class="reader-scroll" tabindex="0">
+  <div class="reader-main"><div class="reader-figure"></div>
+   <div class="reader-body"><h2 id="reader-title"></h2><div class="reader-story"></div></div>
+  </div>
+  <div class="reader-steps"></div>
+ </div>
+ <div class="reader-nav">
+ <button type="button" class="prev"><span aria-hidden="true">←</span> Previous</button>
+ <span class="position mono" aria-live="polite"></span>
+ <button type="button" class="next">Next <span aria-hidden="true">→</span></button>
+ </div>
+</dialog>
 <footer id="contact">
  <div class="wrap">
   <div class="reach"><h2>Get in touch</h2>
@@ -492,12 +686,16 @@ footer :focus-visible{outline-color:#ff9069}
   const get = s => document.querySelector(s);
   const all = s => [...document.querySelectorAll(s)];
   document.documentElement.classList.add('js');
-  const files=all('a[data-cv]');
-  if (files.length && files[0].href.startsWith('data:application/pdf;base64,') && typeof URL.createObjectURL==='function') {
-    const content=atob(files[0].href.split(',')[1]);
-    const pdf=Uint8Array.from(content,c=>c.charCodeAt(0));
-    const url=URL.createObjectURL(new Blob([pdf],{type:'application/pdf'}));
-    files.forEach(link=>link.href=url);
+  const pdfFiles=new Map();
+  for(const link of all('a[data-cv]')){
+    if(!link.href.startsWith('data:application/pdf;base64,')||typeof URL.createObjectURL!=='function')continue;
+    const key=link.dataset.cv;
+    if(!pdfFiles.has(key)){
+      const content=atob(link.href.split(',')[1]);
+      const bytes=Uint8Array.from(content, c=>c.charCodeAt(0));
+      pdfFiles.set(key,URL.createObjectURL(new Blob([bytes],{type:'application/pdf'})));
+    }
+    link.href=pdfFiles.get(key);
   }
   const clock = new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Manila',hour:'2-digit',minute:'2-digit',hour12:true});
   function tick(){
@@ -532,7 +730,7 @@ footer :focus-visible{outline-color:#ff9069}
     const keys = query.value.trim().toLowerCase().split(/\s+/);
     let n = 0;
     for(const item of cases){
-      const content = (item.textContent+' '+item.id).toLowerCase();
+      const content = (item.textContent+' '+item.id+' '+item.dataset.kind).toLowerCase();
       const matches = (selected==='All'||selected===item.dataset.kind) && keys.every(key=>content.includes(key));
       item.hidden = !matches;
       if(matches)n++;
@@ -542,7 +740,9 @@ footer :focus-visible{outline-color:#ff9069}
     get('#count').textContent=String(n)+(n===1?' project':' projects');
     get('.empty').hidden=n>0;
   }
-  filters.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.category;apply()}));
+  filters.forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.category;apply();
+    const hash=selected==='Healthcare IT'?'#healthcare-it':selected==='Remote Security Support'?'#remote-support':'#work';
+    setHash(hash)}));
   query.addEventListener('input',apply);
   function searchOpen(state){
     bar.hidden=!state;
@@ -555,19 +755,91 @@ footer :focus-visible{outline-color:#ff9069}
   get('#searchbar .reset').addEventListener('click',()=>{query.value='';apply();query.focus()});
   get('.empty .reset').addEventListener('click',()=>{selected='All';query.value='';apply();filters[0].focus()});
   document.addEventListener('keydown',e=>{
-    if(e.key!=='Escape')return;
+    if(e.key!=='Escape'||dialog.open)return;
     if(nav.classList.contains('open')){navOpen(false);menu.focus()}
     else if(!bar.hidden)searchOpen(false);
     else if(e.target.closest('details[open]'))e.target.closest('details').open=false;
   });
+  const dialog=get('#reader');
+  const canShow=typeof dialog.showModal==='function';
+  const sectionIds={'healthcare-it':'Healthcare IT','remote-support':'Remote Security Support','physical-security':'Remote Security Support'};
+  let active, source, returnHash='';
+  const visibleCases=()=>cases.filter(x=>!x.hidden);
+  function setHash(value,add=false){
+    try{history[add?'pushState':'replaceState'](null,'',location.href.split('#')[0]+value)}catch{}
+  }
+  function present(item,update=false){
+    if(!canShow){item.open=true;return}
+    const list=visibleCases();
+    active=item;
+    get('#reader-title').textContent=item.querySelector('.case-title').textContent;
+    get('#reader-kind').textContent=item.querySelector('.type').textContent;
+    get('.reader-story').replaceChildren(item.querySelector('.narrative').cloneNode(true));
+    get('.reader-figure').replaceChildren(item.querySelector('.art-wrap').cloneNode(true),item.querySelector('.stack').cloneNode(true));
+    get('.reader-steps').replaceChildren(item.querySelector('.flow').cloneNode(true));
+    get('.position').textContent=(list.indexOf(item)+1)+' / '+list.length;
+    get('.reader-nav').hidden=list.length<2;
+    if(update)setHash('#'+item.id,!dialog.open);
+    if(!dialog.open)dialog.showModal();
+    get('.reader-scroll').scrollTop=0;
+  }
+  function closeStory(restore=true){
+    if(!dialog.open)return;
+    dialog.close();
+    if(restore)setHash(returnHash);
+    if(source)source.focus({preventScroll:true});
+    source=null;
+  }
+  function adjacent(step){
+    const list=visibleCases();
+    present(list[(list.indexOf(active)+step+list.length)%list.length],true);
+  }
+  if(canShow){
+    cases.forEach(item=>{
+      const trigger=item.querySelector('summary');
+      trigger.setAttribute('aria-haspopup','dialog');
+      trigger.addEventListener('click',e=>{
+        e.preventDefault();
+        source=trigger;
+        returnHash=location.hash;
+        present(item,true);
+      });
+    });
+    get('.dismiss').addEventListener('click',()=>closeStory());
+    get('.prev').addEventListener('click',()=>adjacent(-1));
+    get('.next').addEventListener('click',()=>adjacent(1));
+    dialog.addEventListener('cancel',e=>{e.preventDefault();closeStory()});
+    dialog.addEventListener('click',e=>{
+      const b=dialog.getBoundingClientRect();
+      if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))closeStory();
+    });
+    dialog.addEventListener('keydown',e=>{
+      if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+        e.preventDefault();adjacent(e.key==='ArrowRight'?1:-1);
+      }
+    });
+  }
   function jump(){
-    const target = document.getElementById(location.hash.slice(1));
+    const id=location.hash.slice(1);
+    const target=document.getElementById(id);
+    if(dialog.open)closeStory(false);
+    if(Object.hasOwn(sectionIds,id)){
+      selected=sectionIds[id];query.value='';apply();
+      get('#work').scrollIntoView({block:'start'});
+      return;
+    }
     if(target && target.classList.contains('case')){
-      if (target.hidden) {selected='All'; query.value='';apply()}
-      target.open=true;
-      target.scrollIntoView({block:'start'});
+      selected=target.dataset.kind;
+      query.value='';apply();
+      source=target.querySelector('summary');
+      returnHash='#work';
+      get('#work').scrollIntoView({block:'start',behavior:'instant'});
+      present(target);
     }
   }
+  all('.examples').forEach(link=>link.addEventListener('click',e=>{
+    if(location.hash===link.hash){e.preventDefault();jump()}
+  }));
   window.addEventListener('hashchange',jump);
   if(location.hash)jump();
   const copy = get('.copy'), addr = get('.address a'), feedback=get('.copy-status');
